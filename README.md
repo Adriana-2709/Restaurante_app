@@ -37,7 +37,7 @@ python main.py
 Cono simple (sabor vainilla) - $1.75
 Copa de helado (sabor chocolate) - $3.00
 Batido (sabor fresa) - $2.50
---- Clientes de Heladería Polo Norte ---
+--- Clientes de Heladería Abby---
 Valeria Castro (Tel: 0991234567) - 6 helados - Cliente frecuente
 Antonio Pozo (Tel: 0987654321) - 2 helados - Cliente nuevo
 Producto más caro: Copa de helado (sabor chocolate) - $3.00
